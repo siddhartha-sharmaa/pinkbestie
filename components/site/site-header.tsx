@@ -9,9 +9,12 @@ import { cn } from '@/lib/utils'
 
 const MENU_ITEMS = [
   { href: '/', label: 'Best Friend Quiz', emoji: '🧸' },
+  { href: '/best-friend-quiz-whatsapp', label: 'WhatsApp Bestie Quiz', emoji: '💬' },
+  { href: '/hindi-friendship-quiz', label: 'Hindi Friendship Quiz', emoji: '🇮🇳' },
   { href: '/crush-quiz', label: 'Flirty Crush Quiz', emoji: '💘' },
   { href: '/couple-quiz', label: 'Couple Dare Quiz', emoji: '💑' },
   { href: '/best-friend-questions', label: '50+ Quiz Questions', emoji: '📝' },
+  { href: '/truth-or-dare-questions', label: 'Truth or Dare', emoji: '🎲' },
 ]
 
 export function SiteHeader() {
